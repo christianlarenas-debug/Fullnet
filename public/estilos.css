@@ -29,8 +29,6 @@ a{color:inherit;text-underline-offset:4px}
 .portada{background:var(--azul);color:#fff}
 .portada .ancho{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center;padding-block:48px}
 .intro p{font-size:20px;margin:22px 0 32px;max-width:36ch}
-.intro .eslogan{font-size:clamp(21px,2vw,25px);font-weight:600;color:var(--cielo);margin:18px 0 0;max-width:none}
-.intro .eslogan+p{margin-top:14px}
 .modos{display:inline-flex;background:var(--marino);border-radius:26px;padding:4px;margin-bottom:14px}
 .modos button{min-height:44px;padding:0 22px;border:0;border-radius:22px;background:none;color:#fff;font:500 16px "Fira Sans","Segoe UI",sans-serif;cursor:pointer}
 .modos button[aria-pressed=true]{background:#fff;color:var(--marino)}

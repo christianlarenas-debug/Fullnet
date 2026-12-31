@@ -27,12 +27,12 @@ Objetivo de la página: que el visitante escriba por WhatsApp.
 - Sección "Nosotros": descripciones de las tres personas (el dueño las dará más adelante)
 - Precios o planes y garantía, si se quieren mostrar
 - Dominio propio
-- Conectar GitHub con Cloudflare (Workers Builds) para que cada cambio aprobado en `main` se publique solo.
-  Hasta entonces, pasar algo a `main` no actualiza la página: hay que publicar aparte
 
 No inventar precios, garantías, testimonios ni datos: si falta algo, preguntar.
 
 ## Publicación
+- GitHub está conectado a Cloudflare (Workers Builds): pasar algo a `main` publica la página. Hacerlo solo con la
+  aprobación del dueño, y comprobar después la página en línea
 - Publicada el 31/12/2026 en https://fullnet.christian-larenas.workers.dev (Worker `fullnet`)
 - El repositorio es público: no subir fotos ni datos de personas sin aprobación del dueño
 
