@@ -18,7 +18,22 @@
       { x: 350, y: 262, central: true, nombre: 'Central', texto: 'Recibe la señal de todos los sensores sin usar cables.' }
     ]
   };
+
+  // Equipos WiFi: el primero es el router principal. BUENA y DEBIL son radios de alcance ilustrativos.
+  const BUENA = 150, DEBIL = 190;
+  const EQUIPOS = [
+    { x: 250, y: 268, central: true, nombre: 'Sala', de: 'de la sala', texto: 'El equipo principal se conecta a internet y reparte la red a los demás.' },
+    { x: 465, y: 176, nombre: 'Dormitorio', de: 'del dormitorio', texto: 'Lleva señal a los dormitorios, lejos del equipo principal.' },
+    { x: 560, y: 255, nombre: 'Garaje', de: 'del garaje', texto: 'Suma señal en el garaje y en la cocina.' },
+    { x: 250, y: 108, nombre: 'Fondo', de: 'del fondo', texto: 'Extiende la misma red al patio o la barbacoa.' }
+  ];
+  PUNTOS.wifi = EQUIPOS.map(e => ({ ...e, alcance: BUENA }));
   const SVG = 'http://www.w3.org/2000/svg';
+  const circulo = (x, y, r, clase) => {
+    const c = document.createElementNS(SVG, 'circle');
+    for (const [k, v] of Object.entries({ cx: x, cy: y, r, class: clase })) c.setAttribute(k, v);
+    return c;
+  };
   const crear = (d, clase) => {
     const p = document.createElementNS(SVG, 'path');
     p.setAttribute('d', d);
@@ -32,8 +47,8 @@
 
   const mostrar = modo => {
     const lista = PUNTOS[modo];
-    for (const id of ['conos', 'conos-dentro', 'ondas', 'puntos']) $(id).replaceChildren();
-    document.querySelectorAll('.modos button').forEach(b => b.setAttribute('aria-pressed', b.dataset.modo === modo));
+    for (const id of ['conos', 'conos-dentro', 'senal', 'ondas', 'puntos']) $(id).replaceChildren();
+    document.querySelectorAll('[data-modo]:is(button)').forEach(b => b.setAttribute('aria-pressed', b.dataset.modo === modo));
     const conos = [], botones = [];
     const elegir = i => {
       botones.forEach((b, n) => b.setAttribute('aria-pressed', n === i));
@@ -48,6 +63,10 @@
         conos[i] = crear(sector(p), 'cono');
         $(p.dentro ? 'conos-dentro' : 'conos').append(conos[i]);
       }
+      if (p.alcance) {
+        conos[i] = circulo(p.x, p.y, p.alcance, 'cono');
+        $('senal').append(conos[i]);
+      }
       if (central && p !== central) $('ondas').append(crear(`M${p.x} ${p.y}L${central.x} ${central.y}`));
       const b = document.createElement('button');
       b.type = 'button';
@@ -61,15 +80,73 @@
     });
     elegir(0);
   };
-  document.querySelectorAll('.modos button').forEach(b => b.addEventListener('click', () => mostrar(b.dataset.modo)));
+  document.querySelectorAll('[data-modo]:is(button)').forEach(b => b.addEventListener('click', () => mostrar(b.dataset.modo)));
   mostrar('camaras');
+
+  // Comparación entre un solo router y una red mesh, con un celular que recorre la casa.
+  const CAMINO = [[440, 228], [437, 292], [330, 292], [255, 292], [255, 365], [140, 365], [140, 110], [385, 92]];
+  const tramos = CAMINO.slice(1).map((p, i) => Math.hypot(p[0] - CAMINO[i][0], p[1] - CAMINO[i][1]));
+  const largo = tramos.reduce((a, b) => a + b);
+  const posicion = parte => {
+    let resto = parte * largo, i = 0;
+    while (i < tramos.length - 1 && resto > tramos[i]) resto -= tramos[i++];
+    const t = Math.min(resto / tramos[i], 1), [a, b] = [CAMINO[i], CAMINO[i + 1]];
+    return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+  };
+  const ambiente = (x, y) => {
+    if (y < 150) return 'Fondo';
+    if (x < 170) return 'Costado';
+    if (y > 340) return 'Entrada';
+    if (y < 245) return 'Dormitorio';
+    return x < 330 ? 'Sala' : 'Cocina';
+  };
+  let red = 'mesh';
+  const recorrer = () => {
+    const [x, y] = posicion($('paso').value / 100);
+    const lista = red === 'mesh' ? EQUIPOS : EQUIPOS.slice(0, 1);
+    const distancia = e => Math.hypot(e.x - x, e.y - y);
+    const cerca = lista.reduce((a, b) => distancia(b) < distancia(a) ? b : a);
+    const d = distancia(cerca);
+    const nivel = d <= BUENA ? 'buena' : d <= DEBIL ? 'debil' : 'nula';
+    $('celular').setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+    $('celular').setAttribute('class', nivel);
+    $('enlace').setAttribute('d', nivel === 'nula' ? '' : `M${cerca.x} ${cerca.y}L${x.toFixed(1)} ${y.toFixed(1)}`);
+    $('enlace').setAttribute('class', nivel);
+    const lugar = ambiente(x, y);
+    const texto = nivel === 'nula' ? 'El router no llega hasta acá.'
+      : nivel === 'debil' ? 'La señal del router llega débil.'
+      : red === 'router' ? 'Buena señal: está cerca del router.'
+      : `Conectado al equipo ${cerca.de}, con la misma red y la misma contraseña.`;
+    if ($('estado-red').textContent !== `${lugar}. ${texto}`) {
+      const fuerte = document.createElement('strong');
+      fuerte.textContent = lugar + '. ';
+      $('estado-red').replaceChildren(fuerte, texto);
+    }
+    $('paso').setAttribute('aria-valuetext', lugar);
+  };
+  const cambiarRed = nueva => {
+    red = nueva;
+    document.querySelectorAll('[data-red]').forEach(b => b.setAttribute('aria-pressed', b.dataset.red === red));
+    const lista = red === 'mesh' ? EQUIPOS : EQUIPOS.slice(0, 1);
+    $('cobertura').replaceChildren(...lista.flatMap(e => [circulo(e.x, e.y, DEBIL, 'alcance'), circulo(e.x, e.y, BUENA, 'alcance fuerte')]));
+    $('equipos').replaceChildren(...lista.map(e => circulo(e.x, e.y, 12, 'equipo')));
+    recorrer();
+  };
+  document.querySelectorAll('[data-red]').forEach(b => b.addEventListener('click', () => cambiarRed(b.dataset.red)));
+  $('paso').addEventListener('input', recorrer);
+  cambiarRed('mesh');
 
   const form = $('formulario');
   const armar = () => {
-    const { servicio, lugar, zona } = Object.fromEntries(new FormData(form));
+    const datos = new FormData(form);
+    const { lugar, zona } = Object.fromEntries(datos);
+    const servicios = datos.getAll('servicio');
+    const pedido = servicios.length
+      ? `consultar por ${new Intl.ListFormat('es').format(servicios)}`
+      : 'hacer una consulta';
     const extra = $('extra').value.trim();
     const donde = zona === 'otra' ? '. Estoy en otra zona y quiero saber si llegan.' : ` ${zona}.`;
-    const texto = `Hola FullNet, quiero consultar por ${servicio} para ${lugar}${donde}${extra ? ' ' + extra : ''}`;
+    const texto = `Hola FullNet, quiero ${pedido} para ${lugar}${donde}${extra ? ' ' + extra : ''}`;
     $('vista').textContent = texto;
     $('enviar').href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`;
   };
@@ -77,4 +154,13 @@
   form.addEventListener('submit', e => e.preventDefault());
   document.querySelectorAll('[data-elegir]').forEach(a => a.addEventListener('click', () => { $(a.dataset.elegir).checked = true; armar(); }));
   armar();
+
+  // En el celular, el botón fijo se oculta cuando ya hay otro botón de WhatsApp a la vista.
+  const visibles = new Set();
+  const observador = new IntersectionObserver(cambios => {
+    for (const c of cambios) visibles[c.isIntersecting ? 'add' : 'delete'](c.target);
+    $('wa-flotante').classList.toggle('oculto', visibles.size > 0);
+  });
+  observador.observe($('wa-portada'));
+  observador.observe($('enviar'));
 }

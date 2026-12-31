@@ -1,23 +1,29 @@
 # FullNet: página web
 
-Sitio de FullNet, que ofrece cámaras de seguridad y alarmas inalámbricas en Uruguay.
+Sitio de FullNet, que ofrece cámaras de seguridad, alarmas inalámbricas, instalaciones de red y WiFi mesh en Uruguay.
 Objetivo de la página: que el visitante escriba por WhatsApp.
 
 ## Datos confirmados por el dueño
-- Servicios: cámaras de seguridad y alarmas inalámbricas
+- Eslogan: "La seriedad es nuestro compromiso"
+- Servicios: cámaras de seguridad, alarmas inalámbricas, instalaciones de red y WiFi mesh
 - Zonas: Canelones, Montevideo y Maldonado. "Consulte por otras zonas"
-- Teléfono: 094 19 58 00 (internacional: +598 94 195 800)
+- Lugares: casas, apartamentos, comercios, edificios y cooperativas
+- Teléfono con WhatsApp: 094 19 58 00 (internacional: +598 94 195 800)
 - Correo público: christian.larenas@gmail.com
-
-## Supuestos sin confirmar (ya aparecen en la página)
-- El 094 19 58 00 tiene WhatsApp
-- Se atienden casas, apartamentos y comercios
-- Las cámaras graban; la alarma usa sensores de puerta, ventana y movimiento, con sirena y central
+- Las cámaras graban y se pueden ver desde el celular
+- La alarma usa sensores de puerta, ventana y movimiento, con sirena y central
+- Instalaciones de red: lo necesario para que quede funcionando y prolijo
+- Marcas con las que trabaja: Hikvision, Dahua, Intelbras, TP-Link, VIGI y Tiandy
+- "Nosotros" muestra a tres personas con foto, nombre y descripción, sin celulares ni correos personales
+- Mesh mejora la cobertura: nunca decir que aumenta la velocidad contratada
 
 ## Pendiente
-- Confirmar los supuestos de arriba
-- Precios o planes, marcas y garantía, si se quieren mostrar
-- Si las cámaras se pueden ver desde el celular
+- Logos de proveedores: van los nombres en texto hasta tener los archivos oficiales y su
+  autorización de uso (Dahua la exige por escrito)
+- Qué marca se usa para mesh
+- Sección "Nosotros": las tres tarjetas son provisorias. Faltan fotos, nombres y descripciones;
+  no publicar la página con las tarjetas vacías
+- Precios o planes y garantía, si se quieren mostrar
 - Fotos de trabajos reales
 - Dominio propio
 - Publicar en Cloudflare: todavía no se publicó
@@ -28,7 +34,7 @@ No inventar precios, garantías, testimonios ni datos: si falta algo, preguntar.
 ## Archivos
 - `public/index.html`: textos y estructura
 - `public/estilos.css`: diseño
-- `public/app.js`: plano interactivo y armado del mensaje de WhatsApp
+- `public/app.js`: plano interactivo, comparación de WiFi mesh y armado del mensaje de WhatsApp
 - `public/logo.webp`, `public/icono.png`: versiones para la web
 - `recursos/logo-original.png`: logo original, no se publica
 - `wrangler.jsonc`: Cloudflare Workers, sirve la carpeta `public`
@@ -40,7 +46,7 @@ HTML, CSS y JavaScript simples, sin compilación ni dependencias. El teléfono a
 - Colores: azul `#0a57c9`, marino `#071a47`, celeste `#5bb4fa`, cielo `#cbe5ff`, blanco `#fefefe`
 - El logo tiene fondo blanco: usarlo solo sobre `#fefefe`
 - Tipografía: Fira Sans. Títulos en 800 cursiva, como la palabra "Full" del logo
-- Pieza central: el plano de la casa con cámaras y sensores
+- Pieza central: el plano de la casa con cámaras, sensores y WiFi. La sección mesh reutiliza el mismo dibujo
 - Textos en español, trato de usted, frases claras y sin exageraciones
 
 ## Forma de trabajo
