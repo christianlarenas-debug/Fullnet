@@ -16,6 +16,8 @@ Objetivo de la página: que el visitante escriba por WhatsApp.
 - Marcas con las que trabaja: Hikvision, Dahua, Intelbras, TP-Link, VIGI y Tiandy
 - "Nosotros", en este orden: Christian Larenas (director), Adrian Bonfrisco (técnico) y Carlos Costa (técnico).
   Foto, nombre y cargo, sin celulares ni correos personales
+- Las ocho fotos de `public/trabajos` son trabajos de FullNet y los clientes permiten mostrarlas.
+  Las dos de cableado son un antes y después del mismo trabajo. No nombrar edificios ni direcciones
 - Mesh mejora la cobertura: nunca decir que aumenta la velocidad contratada
 
 ## Pendiente
@@ -24,7 +26,6 @@ Objetivo de la página: que el visitante escriba por WhatsApp.
 - Qué marca se usa para mesh
 - Sección "Nosotros": descripciones de las tres personas (el dueño las dará más adelante)
 - Precios o planes y garantía, si se quieren mostrar
-- Fotos de trabajos reales
 - Dominio propio
 - Conectar GitHub con Cloudflare (Workers Builds) para que cada cambio aprobado en `main` se publique solo.
   Hasta entonces, pasar algo a `main` no actualiza la página: hay que publicar aparte
@@ -40,6 +41,7 @@ No inventar precios, garantías, testimonios ni datos: si falta algo, preguntar.
 - `public/estilos.css`: diseño
 - `public/app.js`: plano interactivo, comparación de WiFi mesh y armado del mensaje de WhatsApp
 - `public/logo.webp`, `public/icono.png`: versiones para la web
+- `public/trabajos/`: fotos de trabajos realizados
 - `recursos/logo-original.png`: logo original, no se publica
 - `wrangler.jsonc`: Cloudflare Workers, sirve la carpeta `public`
 
