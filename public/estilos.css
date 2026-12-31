@@ -95,9 +95,10 @@ a{color:inherit;text-underline-offset:4px}
 .nosotros h2~p{margin-top:16px;font-size:19px}
 .equipo-personas{list-style:none;margin-block:0;padding:0 0 80px;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
 .equipo-personas li{background:var(--blanco);color:var(--marino);border-radius:4px 28px 28px 28px;overflow:hidden}
-.retrato{display:block;width:100%;height:auto;aspect-ratio:10/11;object-fit:cover;background:var(--cielo);fill:var(--celeste)}
-.equipo-personas h3{font-size:26px;font-weight:800;font-style:italic;line-height:1.1;margin:24px 24px 8px}
-.equipo-personas p{margin:0 24px 28px}
+.retrato{display:block;width:min(240px,72%);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;margin:32px auto 0;outline:6px solid var(--cielo)}
+.equipo-personas h3{font-size:26px;font-weight:800;font-style:italic;line-height:1.1;margin:28px 24px 8px}
+.equipo-personas p{margin:0 24px 32px}
+.equipo-personas li{text-align:center}
 .proveedores .ancho{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:56px;align-items:center;padding-block:64px}
 .proveedores p{margin-top:12px}
 .proveedores ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px 24px}

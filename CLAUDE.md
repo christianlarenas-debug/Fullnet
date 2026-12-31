@@ -14,15 +14,15 @@ Objetivo de la página: que el visitante escriba por WhatsApp.
 - La alarma usa sensores de puerta, ventana y movimiento, con sirena y central
 - Instalaciones de red: lo necesario para que quede funcionando y prolijo
 - Marcas con las que trabaja: Hikvision, Dahua, Intelbras, TP-Link, VIGI y Tiandy
-- "Nosotros" muestra a tres personas con foto, nombre y descripción, sin celulares ni correos personales
+- "Nosotros", en este orden: Christian Larenas (director), Adrian Bonfrisco (técnico) y Carlos Costa (técnico).
+  Foto, nombre y cargo, sin celulares ni correos personales
 - Mesh mejora la cobertura: nunca decir que aumenta la velocidad contratada
 
 ## Pendiente
 - Logos de proveedores: van los nombres en texto hasta tener los archivos oficiales y su
   autorización de uso (Dahua la exige por escrito)
 - Qué marca se usa para mesh
-- Sección "Nosotros": las tres tarjetas son provisorias. Faltan fotos, nombres y descripciones;
-  no publicar la página con las tarjetas vacías
+- Sección "Nosotros": descripciones de las tres personas (el dueño las dará más adelante)
 - Precios o planes y garantía, si se quieren mostrar
 - Fotos de trabajos reales
 - Dominio propio
