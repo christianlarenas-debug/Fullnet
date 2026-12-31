@@ -10,6 +10,8 @@ Objetivo de la página: que el visitante escriba por WhatsApp.
 - Lugares: casas, apartamentos, comercios, edificios y cooperativas
 - Teléfono con WhatsApp: 094 19 58 00 (internacional: +598 94 195 800)
 - Correo público: christian.larenas@gmail.com
+- Redes: Instagram @fullneturuguay y YouTube @FullnetUruguay, con ícono en Contacto
+- Dominio principal: fullnet.com.uy. fullnet.uy es del dueño y lleva al principal
 - Las cámaras graban y se pueden ver desde el celular
 - La alarma usa sensores de puerta, ventana y movimiento, con sirena y central
 - Instalaciones de red: lo necesario para que quede funcionando y prolijo
@@ -26,14 +28,16 @@ Objetivo de la página: que el visitante escriba por WhatsApp.
 - Qué marca se usa para mesh
 - Sección "Nosotros": descripciones de las tres personas (el dueño las dará más adelante)
 - Precios o planes y garantía, si se quieren mostrar
-- Dominio propio
 
 No inventar precios, garantías, testimonios ni datos: si falta algo, preguntar.
 
 ## Publicación
 - GitHub está conectado a Cloudflare (Workers Builds): pasar algo a `main` publica la página. Hacerlo solo con la
   aprobación del dueño, y comprobar después la página en línea
-- Publicada el 31/12/2026 en https://fullnet.christian-larenas.workers.dev (Worker `fullnet`)
+- Publicada el 31/12/2026 en https://fullnet.com.uy (Worker `fullnet`). También responde en
+  https://fullnet.christian-larenas.workers.dev
+- Los dominios y la redirección de fullnet.uy se configuran en Cloudflare, no en `wrangler.jsonc`
+- El dueño quiere mantener activa la medición de visitas de Cloudflare (Web Analytics)
 - El repositorio es público: no subir fotos ni datos de personas sin aprobación del dueño
 
 ## Archivos
