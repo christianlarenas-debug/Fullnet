@@ -88,6 +88,20 @@ a{color:inherit;text-underline-offset:4px}
 .servicios li{margin-block:6px}.servicios li::marker{color:var(--azul)}
 .servicios a{margin-top:auto;font-weight:600;color:var(--azul);padding-block:10px}
 
+.trabajos{background:var(--cielo)}
+.trabajos .ancho{padding-block:80px}
+.trabajos h2+p{margin:12px 0 28px}
+.trabajos h3{font-size:24px;font-weight:800;font-style:italic;line-height:1.1;margin:44px 0 16px}
+.trabajos img{display:block;width:100%;height:100%;object-fit:cover;border-radius:4px 20px 20px 20px}
+.trabajos .panoramica{height:auto;border-radius:4px 28px 28px 28px}
+.fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.camaras{grid-template-rows:auto auto}
+.camaras img{aspect-ratio:4/3}
+.camaras .alta{grid-row:span 2;aspect-ratio:auto;height:0;min-height:100%}
+.camaras .ancha{grid-column:span 2;aspect-ratio:2/1}
+.cableado img{aspect-ratio:3/4}
+.trabajos figure{margin:0;position:relative}
+.trabajos figcaption{position:absolute;left:12px;bottom:12px;background:var(--marino);color:#fff;font-weight:600;padding:5px 16px;border-radius:4px 16px 16px 16px}
 .nosotros{background:var(--azul);color:#fff}
 .nosotros>div{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:center;padding-block:80px 56px}
 .lema{font-size:clamp(38px,5.4vw,66px);font-weight:800;font-style:italic;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
@@ -150,5 +164,11 @@ dl{margin:0}dt{color:var(--cielo)}dd{margin:0 0 22px;font-size:22px;font-weight:
   .mensaje p{min-height:0}
 }
 @media(max-width:700px){.equipo-personas{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){
+  .trabajos .ancho{padding-block:52px}
+  .trabajos .panoramica{aspect-ratio:3/2;object-position:right}
+  .fotos{grid-template-columns:1fr 1fr;gap:10px}
+  .cableado>img{grid-column:span 2;aspect-ratio:1}
+}
 @media(max-width:520px){.proveedores ul{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
