@@ -1,0 +1,50 @@
+# FullNet: página web
+
+Sitio de FullNet, que ofrece cámaras de seguridad y alarmas inalámbricas en Uruguay.
+Objetivo de la página: que el visitante escriba por WhatsApp.
+
+## Datos confirmados por el dueño
+- Servicios: cámaras de seguridad y alarmas inalámbricas
+- Zonas: Canelones, Montevideo y Maldonado. "Consulte por otras zonas"
+- Teléfono: 094 19 58 00 (internacional: +598 94 195 800)
+- Correo público: christian.larenas@gmail.com
+
+## Supuestos sin confirmar (ya aparecen en la página)
+- El 094 19 58 00 tiene WhatsApp
+- Se atienden casas, apartamentos y comercios
+- Las cámaras graban; la alarma usa sensores de puerta, ventana y movimiento, con sirena y central
+
+## Pendiente
+- Confirmar los supuestos de arriba
+- Precios o planes, marcas y garantía, si se quieren mostrar
+- Si las cámaras se pueden ver desde el celular
+- Fotos de trabajos reales
+- Dominio propio
+- Publicar en Cloudflare: todavía no se publicó
+- Conectar GitHub con Cloudflare para publicar cada cambio aprobado
+
+No inventar precios, garantías, testimonios ni datos: si falta algo, preguntar.
+
+## Archivos
+- `public/index.html`: textos y estructura
+- `public/estilos.css`: diseño
+- `public/app.js`: plano interactivo y armado del mensaje de WhatsApp
+- `public/logo.webp`, `public/icono.png`: versiones para la web
+- `recursos/logo-original.png`: logo original, no se publica
+- `wrangler.jsonc`: Cloudflare Workers, sirve la carpeta `public`
+
+HTML, CSS y JavaScript simples, sin compilación ni dependencias. El teléfono aparece en
+`index.html` (enlaces y datos estructurados) y en `app.js`: si cambia, actualizar los dos.
+
+## Diseño y textos
+- Colores: azul `#0a57c9`, marino `#071a47`, celeste `#5bb4fa`, cielo `#cbe5ff`, blanco `#fefefe`
+- El logo tiene fondo blanco: usarlo solo sobre `#fefefe`
+- Tipografía: Fira Sans. Títulos en 800 cursiva, como la palabra "Full" del logo
+- Pieza central: el plano de la casa con cámaras y sensores
+- Textos en español, trato de usted, frases claras y sin exageraciones
+
+## Forma de trabajo
+- Comunicarse con el dueño en español
+- Probar cada cambio en celular (375 px) y computadora (1280 px)
+- Mostrar los cambios y pedir su aprobación antes de publicar
+- No guardar contraseñas ni claves en el repositorio

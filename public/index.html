@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es-UY">
+<head>
+<meta charset="utf-8">
+<title>FullNet: cámaras de seguridad y alarmas inalámbricas</title>
+<meta name="claude:search" content="Sitio web de FullNet, empresa de cámaras de seguridad y alarmas inalámbricas en Canelones, Montevideo y Maldonado. Muestra un plano interactivo de una casa con cámaras y sensores, y arma un mensaje para consultar por WhatsApp. Diseño azul y blanco.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Cámaras de seguridad y alarmas inalámbricas en Canelones, Montevideo y Maldonado. Consulte por WhatsApp al 094 19 58 00.">
+<meta name="theme-color" content="#0a57c9">
+<meta property="og:title" content="FullNet: cámaras de seguridad y alarmas inalámbricas">
+<meta property="og:description" content="Canelones, Montevideo y Maldonado. Consulte por WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="icon" href="icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,400;0,500;0,600;1,800&display=swap">
+<link rel="stylesheet" href="estilos.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"FullNet","telephone":"+59894195800","email":"christian.larenas@gmail.com","areaServed":["Canelones","Montevideo","Maldonado"]}
+</script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="cabecera">
+  <div class="ancho">
+    <a class="marca" href="#contenido"><img src="logo.webp" width="486" height="264" alt="FullNet"></a>
+    <nav aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#consulta">Consultar</a>
+      <a href="#contacto">Zona y contacto</a>
+    </nav>
+    <a class="tel" href="tel:+59894195800">094 19 58 00</a>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="portada">
+  <div class="ancho">
+    <div class="intro">
+      <h1>Cámaras de seguridad y alarmas inalámbricas</h1>
+      <p>Para casas y comercios de Canelones, Montevideo y Maldonado. Cuéntenos qué quiere proteger y lo conversamos por WhatsApp.</p>
+      <a class="boton claro" href="https://wa.me/59894195800?text=Hola%20FullNet%2C%20quiero%20hacer%20una%20consulta.">Escribir por WhatsApp</a>
+    </div>
+    <div class="demo">
+      <div class="modos" role="group" aria-label="Qué mostrar en el plano">
+        <button type="button" id="modo-camaras" data-modo="camaras" aria-pressed="true">Cámaras</button>
+        <button type="button" id="modo-alarma" data-modo="alarma" aria-pressed="false">Alarma</button>
+      </div>
+      <div class="plano" id="plano" data-modo="camaras">
+        <svg viewBox="0 0 640 520" aria-hidden="true">
+          <defs>
+            <clipPath id="lote"><path d="M20 20H620V460H20Z"/></clipPath>
+            <clipPath id="sala"><path d="M170 245H330V340H170Z"/></clipPath>
+          </defs>
+          <rect class="terreno" x="20" y="20" width="600" height="440"/>
+          <rect class="calle" y="472" width="640" height="48"/>
+          <path class="raya" d="M10 496H640"/>
+          <path class="piso" d="M236 340h38v120h-38zM502 340h76v120h-76z"/>
+          <g class="arboles"><circle cx="70" cy="70" r="28"/><circle cx="120" cy="54" r="18"/><circle cx="560" cy="82" r="32"/><circle cx="75" cy="410" r="24"/></g>
+          <g id="conos" clip-path="url(#lote)"></g>
+          <path class="casa" d="M170 150H490V230H590V340H170Z"/>
+          <g id="conos-dentro" clip-path="url(#sala)"></g>
+          <path class="muro" d="M170 150H490V230H590V340H170ZM490 230V340M330 150V180M330 212V275M330 310V340M170 245H200M235 245H420M455 245H490"/>
+          <path class="abertura" d="M236 340h38M225 150h55M385 150h55M370 340h60M506 340h68"/>
+          <path class="cerco" d="M236 460H20V20H620V460H578M502 460H274"/>
+          <g class="auto"><rect x="516" y="362" width="48" height="84" rx="13"/><path d="M523 386q17-9 34 0l-4 14h-26zM527 426h26l4 10q-17 6-34 0z"/></g>
+          <g class="cuartos"><text x="236" y="205">Dormitorio</text><text x="410" y="205">Dormitorio</text><text x="228" y="300">Sala</text><text x="410" y="297">Cocina</text><text x="540" y="292">Garaje</text><text x="330" y="60">Fondo</text><text x="50" y="501" class="ncalle">Calle</text></g>
+          <g id="ondas" fill="none"></g>
+        </svg>
+        <div id="puntos"></div>
+      </div>
+      <p class="detalle" id="detalle" aria-live="polite"></p>
+      <p class="nota">Plano de ejemplo. Toque un punto para ver qué hace.</p>
+    </div>
+  </div>
+</section>
+
+<section class="servicios" id="servicios">
+  <div class="ancho">
+    <article>
+      <h2>Las cámaras muestran qué pasó</h2>
+      <p>Se colocan donde hay que ver: el portón, la entrada, el garaje, el fondo o la caja de un comercio. Sirven para mirar lo que ocurre y para revisar después lo que quedó grabado.</p>
+      <h3>Convienen si quiere</h3>
+      <ul><li>Ver quién llega a su puerta</li><li>Tener registro de lo que pasa en su comercio</li><li>Cubrir lugares que no se ven desde adentro</li></ul>
+      <a href="#consulta" data-elegir="s-camaras">Consultar por cámaras</a>
+    </article>
+    <article>
+      <h2>La alarma avisa cuando alguien entra</h2>
+      <p>Los sensores detectan una puerta que se abre o una persona que se mueve, y hacen sonar la sirena. Al ser inalámbricos, se comunican con la central sin tender cables por las paredes.</p>
+      <h3>Conviene si quiere</h3>
+      <ul><li>Proteger la casa cuando no hay nadie</li><li>Cerrar el local con puertas y ventanas controladas</li><li>Evitar obras y cables a la vista</li></ul>
+      <a href="#consulta" data-elegir="s-alarma">Consultar por alarmas</a>
+    </article>
+  </div>
+</section>
+
+<section class="consulta" id="consulta">
+  <div class="ancho">
+    <form id="formulario">
+      <h2>Arme su consulta</h2>
+      <p>Elija las opciones y el mensaje se escribe solo. Usted lo revisa y lo envía desde su WhatsApp.</p>
+      <fieldset><legend>¿Qué necesita?</legend>
+        <label><input type="radio" id="s-camaras" name="servicio" value="cámaras de seguridad" checked><span>Cámaras</span></label>
+        <label><input type="radio" id="s-alarma" name="servicio" value="una alarma inalámbrica"><span>Alarma</span></label>
+        <label><input type="radio" id="s-ambas" name="servicio" value="cámaras de seguridad y una alarma inalámbrica"><span>Las dos cosas</span></label>
+      </fieldset>
+      <fieldset><legend>¿Para qué lugar?</legend>
+        <label><input type="radio" id="l-casa" name="lugar" value="una casa" checked><span>Casa</span></label>
+        <label><input type="radio" id="l-apto" name="lugar" value="un apartamento"><span>Apartamento</span></label>
+        <label><input type="radio" id="l-comercio" name="lugar" value="un comercio"><span>Comercio</span></label>
+      </fieldset>
+      <fieldset><legend>¿En qué zona?</legend>
+        <label><input type="radio" id="z-canelones" name="zona" value="en Canelones" checked><span>Canelones</span></label>
+        <label><input type="radio" id="z-montevideo" name="zona" value="en Montevideo"><span>Montevideo</span></label>
+        <label><input type="radio" id="z-maldonado" name="zona" value="en Maldonado"><span>Maldonado</span></label>
+        <label><input type="radio" id="z-otra" name="zona" value="otra"><span>Otra zona</span></label>
+      </fieldset>
+      <label class="campo" for="extra">Algo más que quiera contarnos (opcional)</label>
+      <textarea id="extra" rows="2" maxlength="300" placeholder="Por ejemplo: tengo dos entradas y un galpón al fondo"></textarea>
+    </form>
+    <div class="mensaje">
+      <h3>Su mensaje</h3>
+      <p id="vista" aria-live="polite">Hola FullNet, quiero consultar por cámaras de seguridad para una casa en Canelones.</p>
+      <a class="boton" id="enviar" href="https://wa.me/59894195800">Abrir en WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="contacto" id="contacto">
+  <div class="ancho">
+    <div>
+      <h2>Dónde trabajamos</h2>
+      <ul class="zonas"><li>Canelones</li><li>Montevideo</li><li>Maldonado</li></ul>
+      <p>Consulte por otras zonas.</p>
+    </div>
+    <div>
+      <h2>Contacto</h2>
+      <dl>
+        <dt>Teléfono y WhatsApp</dt><dd><a href="tel:+59894195800">094 19 58 00</a></dd>
+        <dt>Correo</dt><dd><a href="mailto:christian.larenas@gmail.com">christian.larenas@gmail.com</a></dd>
+      </dl>
+    </div>
+  </div>
+  <p class="ancho pie">FullNet, cámaras de seguridad y alarmas inalámbricas</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

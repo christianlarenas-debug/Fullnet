@@ -1,0 +1,100 @@
+:root{color-scheme:light;--azul:#0a57c9;--marino:#071a47;--cielo:#cbe5ff;--celeste:#5bb4fa;--blanco:#fefefe}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--blanco);color:var(--marino);font:17px/1.55 "Fira Sans","Segoe UI",sans-serif;overflow-x:clip}
+.ancho{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2{font-weight:800;font-style:italic;line-height:1.05;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,4.7vw,58px)}
+h2{font-size:clamp(28px,3.2vw,40px)}
+p{margin:0;max-width:62ch}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--marino);outline-offset:3px}
+.portada :focus-visible,.contacto :focus-visible{outline-color:#fff}
+.saltar{position:absolute;left:-999px}
+.saltar:focus{left:12px;top:12px;background:#fff;padding:12px;z-index:9}
+.boton{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 28px;background:var(--azul);color:#fff;font-weight:600;font-size:18px;text-decoration:none;border-radius:4px 27px 27px 27px}
+.boton:hover{background:var(--marino)}
+.boton.claro{background:#fff;color:var(--marino)}
+.boton.claro:hover{background:var(--cielo)}
+
+.cabecera .ancho{display:flex;align-items:center;gap:32px;padding-block:10px}
+.marca{margin-right:auto;display:block}
+.marca img{display:block;height:86px;width:auto}
+.cabecera nav{display:flex;gap:28px}
+.cabecera nav a{text-decoration:none;padding-block:10px}
+.cabecera nav a:hover{text-decoration:underline}
+.tel{font-weight:600;font-size:20px;white-space:nowrap;text-decoration:none;padding-block:8px}
+
+.portada{background:var(--azul);color:#fff}
+.portada .ancho{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center;padding-block:48px}
+.intro p{font-size:20px;margin:22px 0 32px;max-width:36ch}
+.modos{display:inline-flex;background:var(--marino);border-radius:26px;padding:4px;margin-bottom:14px}
+.modos button{min-height:44px;padding:0 22px;border:0;border-radius:22px;background:none;color:#fff;font:500 16px "Fira Sans","Segoe UI",sans-serif;cursor:pointer}
+.modos button[aria-pressed=true]{background:#fff;color:var(--marino)}
+.plano{position:relative}
+.plano svg{display:block;width:100%;height:auto}
+.terreno{fill:#0b4bb0}.calle{fill:var(--marino)}.raya{stroke:#fff;stroke-width:3;stroke-dasharray:22 18;opacity:.45}
+.piso{fill:#3b82e4}.arboles{fill:#083c92}
+.casa{fill:#fff}.muro{fill:none;stroke:var(--marino);stroke-width:7;stroke-linejoin:round}
+.abertura{stroke:var(--celeste);stroke-width:7}
+.cerco{fill:none;stroke:#fff;stroke-width:4}
+.auto rect{fill:var(--marino)}.auto path{fill:var(--celeste)}
+.cuartos{fill:var(--marino);font:500 16px "Fira Sans","Segoe UI",sans-serif;text-anchor:middle}
+.cuartos .ncalle,.cuartos text:nth-child(6){fill:#fff}
+.ncalle{paint-order:stroke;stroke:var(--marino);stroke-width:16px}
+.cono{fill:#bfe1ff;opacity:.42;transition:opacity .2s}
+.cono.activo{opacity:.86}
+#conos-dentro .cono{fill:var(--celeste)}
+#ondas path{stroke:var(--azul);stroke-width:2.5;stroke-dasharray:3 6;opacity:.7}
+#puntos button{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+#puntos span{display:block;width:26px;height:26px;border-radius:50%;background:var(--azul);border:4px solid #fff;box-shadow:0 0 0 3px var(--marino)}
+#puntos button[aria-pressed=true] span{background:var(--marino);width:32px;height:32px;box-shadow:0 0 0 4px var(--celeste)}
+.detalle{margin-top:14px;min-height:3.1em}
+.detalle strong{font-weight:600}
+.nota{font-size:14px;color:#dcecff}
+
+.servicios .ancho{display:grid;grid-template-columns:1fr 1fr;padding-block:80px}
+.servicios article{display:flex;flex-direction:column;align-items:flex-start;padding-right:56px}
+.servicios article+article{padding:0 0 0 56px;border-left:4px solid var(--celeste)}
+.servicios h2{margin-bottom:20px}
+.servicios h3{font-size:17px;font-weight:600;margin:26px 0 6px}
+.servicios ul{margin:0 0 28px;padding-left:20px}
+.servicios li{margin-block:6px}.servicios li::marker{color:var(--azul)}
+.servicios a{margin-top:auto;font-weight:600;color:var(--azul);padding-block:10px}
+
+.consulta{background:var(--cielo)}
+.consulta .ancho{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:center;padding-block:72px}
+.consulta h2{margin-bottom:14px}
+fieldset{border:0;padding:0;margin:26px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+legend,.campo{font-weight:600;padding:0;margin-bottom:10px}
+.campo{display:block;margin-top:26px}
+fieldset label{position:relative}
+fieldset input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+fieldset span{display:flex;align-items:center;min-height:46px;padding:0 20px;border-radius:23px;background:#fff;border:2px solid #fff}
+fieldset input:hover+span{border-color:var(--azul)}
+fieldset input:checked+span{background:var(--marino);border-color:var(--marino);color:#fff}
+fieldset input:focus-visible+span{outline:3px solid var(--azul);outline-offset:3px}
+textarea{width:100%;font:inherit;color:inherit;background:#fff;border:2px solid #fff;border-radius:12px;padding:12px 16px;resize:vertical}
+textarea::placeholder{color:#52628a}
+.mensaje h3{font-size:17px;font-weight:600;margin:0 0 10px}
+.mensaje p{background:#fff;border-radius:4px 24px 24px 24px;padding:24px;font-size:20px;margin-bottom:20px;overflow-wrap:anywhere;min-height:9em}
+.mensaje .boton{width:100%}
+
+.contacto{background:var(--marino);color:#fff}
+.contacto>.ancho:first-child{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;padding-block:72px 48px}
+.contacto h2{font-size:24px;margin-bottom:20px}
+.zonas{list-style:none;margin:0 0 20px;padding:0;font-size:clamp(38px,5.4vw,66px);font-weight:800;font-style:italic;line-height:1.08;letter-spacing:-.02em;color:var(--celeste)}
+dl{margin:0}dt{color:var(--cielo)}dd{margin:0 0 22px;font-size:22px;font-weight:500;overflow-wrap:anywhere}
+.contacto .pie{padding-block:20px 32px;font-size:15px;color:var(--cielo);max-width:none}
+
+@media(max-width:900px){
+  .cabecera nav{display:none}
+  .marca img{height:70px}
+  .portada .ancho{grid-template-columns:minmax(0,1fr);gap:36px;padding-block:36px}
+  .servicios .ancho{grid-template-columns:minmax(0,1fr);padding-block:56px}
+  .servicios article{padding:0}
+  .servicios article+article{padding:36px 0 0;margin-top:32px;border-left:0;border-top:4px solid var(--celeste)}
+  .consulta .ancho,.contacto>.ancho:first-child{grid-template-columns:minmax(0,1fr);gap:36px;padding-block:52px}
+  .mensaje p{min-height:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
