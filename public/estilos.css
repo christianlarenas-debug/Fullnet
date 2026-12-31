@@ -140,6 +140,11 @@ textarea::placeholder{color:#52628a}
 .contacto h2{font-size:24px;margin-bottom:20px}
 .zonas{list-style:none;margin:0 0 20px;padding:0;font-size:clamp(38px,5.4vw,66px);font-weight:800;font-style:italic;line-height:1.08;letter-spacing:-.02em;color:var(--celeste)}
 dl{margin:0}dt{color:var(--cielo)}dd{margin:0 0 22px;font-size:22px;font-weight:500;overflow-wrap:anywhere}
+.redes{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:16px 32px}
+.redes a{display:flex;align-items:center;gap:12px;min-height:44px;color:#fff;text-decoration:none}
+.redes a:hover span{text-decoration:underline}
+.redes svg{width:30px;height:30px;flex:none;fill:var(--celeste)}
+.redes b{display:block;font-size:15px;font-weight:400;color:var(--cielo)}
 .contacto .pie{padding-block:20px 32px;font-size:15px;color:var(--cielo);max-width:none}
 .pie strong{display:block;font-size:20px;font-weight:600;color:#fff;margin-bottom:4px}
 .flotante{display:none}
