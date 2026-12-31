@@ -26,10 +26,14 @@ Objetivo de la página: que el visitante escriba por WhatsApp.
 - Precios o planes y garantía, si se quieren mostrar
 - Fotos de trabajos reales
 - Dominio propio
-- Publicar en Cloudflare: todavía no se publicó
-- Conectar GitHub con Cloudflare para publicar cada cambio aprobado
+- Conectar GitHub con Cloudflare (Workers Builds) para que cada cambio aprobado en `main` se publique solo.
+  Hasta entonces, pasar algo a `main` no actualiza la página: hay que publicar aparte
 
 No inventar precios, garantías, testimonios ni datos: si falta algo, preguntar.
+
+## Publicación
+- Publicada el 31/12/2026 en https://fullnet.christian-larenas.workers.dev (Worker `fullnet`)
+- El repositorio es público: no subir fotos ni datos de personas sin aprobación del dueño
 
 ## Archivos
 - `public/index.html`: textos y estructura
