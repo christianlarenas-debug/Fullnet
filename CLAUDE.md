@@ -14,7 +14,7 @@ Objetivo de la página: que el visitante escriba por WhatsApp.
 - La alarma usa sensores de puerta, ventana y movimiento, con sirena y central
 - Instalaciones de red: lo necesario para que quede funcionando y prolijo
 - Marcas con las que trabaja: Hikvision, Dahua, Intelbras, TP-Link, VIGI y Tiandy
-- "Nosotros", en este orden: Christian Larenas (director), Adrian Bonfrisco (socio-técnico) y Carlos Costa (socio-técnico).
+- "Nosotros", en este orden: Christian Larenas (director), Adrián Bonfrisco (socio-técnico) y Carlos Costa (socio-técnico).
   Foto, nombre y cargo, sin celulares ni correos personales
 - Las ocho fotos de `public/trabajos` son trabajos de FullNet y los clientes permiten mostrarlas.
   Las dos de cableado son un antes y después del mismo trabajo. No nombrar edificios ni direcciones
