@@ -155,19 +155,18 @@
   document.querySelectorAll('[data-elegir]').forEach(a => a.addEventListener('click', () => { $(a.dataset.elegir).checked = true; armar(); }));
   armar();
 
-  // El video de YouTube se carga recién al tocarlo. Sin JavaScript, el enlace lo abre en YouTube.
-  const video = document.querySelector('[data-video]');
-  video.addEventListener('click', e => {
+  // Cada video de YouTube se carga recién al tocarlo. Sin JavaScript, el enlace lo abre en YouTube.
+  document.querySelectorAll('[data-video]').forEach(video => video.addEventListener('click', e => {
     e.preventDefault();
     const marco = document.createElement('iframe');
-    marco.className = 'reproductor';
+    marco.className = video.className;
     marco.src = `https://www.youtube-nocookie.com/embed/${video.dataset.video}?autoplay=1&playsinline=1&rel=0`;
     marco.title = video.dataset.titulo;
     marco.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     marco.referrerPolicy = 'strict-origin-when-cross-origin';
     video.replaceWith(marco);
     marco.focus();
-  });
+  }));
 
   // En el celular, el botón fijo se oculta cuando ya hay otro botón de WhatsApp a la vista.
   const visibles = new Set();

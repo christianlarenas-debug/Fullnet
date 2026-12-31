@@ -87,9 +87,11 @@ a{color:inherit;text-underline-offset:4px}
 .servicios li{margin-block:6px}.servicios li::marker{color:var(--azul)}
 .servicios a{margin-top:auto;font-weight:600;color:var(--azul);padding-block:10px}
 
-.video .ancho{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:56px;align-items:center;padding-block:0 80px}
+.video .ancho{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);grid-template-rows:auto 1fr;gap:36px 56px;padding-block:0 80px}
 .video p{margin:16px 0 28px;font-size:19px}
-.reproductor{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;aspect-ratio:4/3;width:100%;border:0;border-radius:4px 28px 28px 28px;background:#000 url(video-ip.webp) center/cover;color:#fff;font-size:19px;font-weight:600;text-decoration:none}
+.reproductor{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;aspect-ratio:4/3;width:100%;border:0;border-radius:4px 28px 28px 28px;background:#000 center/cover;color:#fff;font-size:19px;font-weight:600;text-decoration:none}
+.ip{background-image:url(video-ip.webp)}
+.ezviz{background-image:url(video-ezviz.webp);aspect-ratio:9/16;max-width:420px;grid-area:1/2/3/3;justify-self:end}
 .reproductor span{position:absolute;bottom:16px;background:var(--marino);padding:5px 18px;border-radius:4px 16px 16px 16px}
 .reproductor svg{width:76px;height:76px;padding:16px;border-radius:50%;background:var(--azul);fill:#fff}
 .reproductor:hover svg{background:var(--celeste)}
@@ -177,6 +179,7 @@ dl{margin:0}dt{color:var(--cielo)}dd{margin:0 0 22px;font-size:22px;font-weight:
 @media(max-width:700px){.equipo-personas{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){
   .video .ancho{grid-template-columns:minmax(0,1fr);gap:28px;padding-block:0 52px}
+  .ezviz{grid-area:auto;max-width:none;justify-self:auto}
   .trabajos .ancho{padding-block:52px}
   .trabajos .panoramica{aspect-ratio:3/2;object-position:right}
   .fotos{grid-template-columns:1fr 1fr;gap:10px}

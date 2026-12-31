@@ -11,7 +11,8 @@ Objetivo de la página: que el visitante escriba por WhatsApp.
 - Teléfono con WhatsApp: 094 19 58 00 (internacional: +598 94 195 800)
 - Correo público: christian.larenas@gmail.com
 - Redes: Instagram @fullneturuguay y YouTube @FullnetUruguay, con ícono en Contacto
-- Propaganda en YouTube: "Analógico a IP" (`PLiIioKSRoM`), en la sección `#video`. Se carga recién al tocarla
+- Videos de YouTube en la sección `#video`: "Analógico a IP" (`PLiIioKSRoM`) y "fullnet ezviz" (`407u5s2uXjQ`,
+  vertical). Se cargan recién al tocarlos
 - Dominio principal: fullnet.com.uy. fullnet.uy es del dueño y lleva al principal
 - Las cámaras graban y se pueden ver desde el celular
 - La alarma usa sensores de puerta, ventana y movimiento, con sirena y central
@@ -46,7 +47,7 @@ No inventar precios, garantías, testimonios ni datos: si falta algo, preguntar.
 - `public/estilos.css`: diseño
 - `public/app.js`: plano interactivo, comparación de WiFi mesh y armado del mensaje de WhatsApp
 - `public/logo.webp`, `public/icono.png`: versiones para la web
-- `public/video-ip.webp`: portada del video de YouTube
+- `public/video-ip.webp`, `public/video-ezviz.webp`: portadas de los videos de YouTube
 - `public/trabajos/`: fotos de trabajos realizados
 - `recursos/logo-original.png`: logo original, no se publica
 - `wrangler.jsonc`: Cloudflare Workers, sirve la carpeta `public`
