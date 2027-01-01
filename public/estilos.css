@@ -25,6 +25,8 @@ a{color:inherit;text-underline-offset:4px}
 .cabecera nav a{text-decoration:none;padding-block:10px}
 .cabecera nav a:hover{text-decoration:underline}
 .tel{font-weight:600;font-size:20px;white-space:nowrap;text-decoration:none;padding-block:8px}
+.tels{display:grid;justify-items:end}
+.tels .tel{padding-block:3px;line-height:1.5}
 
 .portada{background:var(--azul);color:#fff}
 .portada .ancho{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center;padding-block:48px}
@@ -185,5 +187,6 @@ dl{margin:0}dt{color:var(--cielo)}dd{margin:0 0 22px;font-size:22px;font-weight:
   .fotos{grid-template-columns:1fr 1fr;gap:10px}
   .cableado>img{grid-column:span 2;aspect-ratio:1}
 }
+@media(max-width:360px){.tels{align-self:start}.cabecera nav{font-size:14px;gap:4px}}
 @media(max-width:520px){.proveedores ul{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
