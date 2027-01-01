@@ -21,7 +21,7 @@ Objetivo de la página: que el visitante escriba por WhatsApp.
 - Instalaciones de red: lo necesario para que quede funcionando y prolijo
 - Marcas con las que trabaja: Hikvision, Dahua, Intelbras, TP-Link, VIGI, Tiandy y EZVIZ
 - "Nosotros", en este orden: Christian Larenas (director), Adrián Bonfrisco (socio-técnico) y Carlos Costa (socio-técnico).
-  Foto, nombre y cargo, sin celulares ni correos personales
+  Foto, nombre, cargo y descripción (armadas con lo que escribió el dueño), sin celulares ni correos personales
 - Las ocho fotos de `public/trabajos` son trabajos de FullNet y los clientes permiten mostrarlas.
   Las dos de cableado son un antes y después del mismo trabajo. No nombrar edificios ni direcciones
 - Mesh mejora la cobertura: nunca decir que aumenta la velocidad contratada
@@ -30,8 +30,6 @@ Objetivo de la página: que el visitante escriba por WhatsApp.
 - Logos de proveedores: van los nombres en texto hasta tener los archivos oficiales y su
   autorización de uso (Dahua la exige por escrito)
 - Qué marca se usa para mesh
-- Sección "Nosotros": descripción de Carlos (el dueño la dará más adelante). Las de Christian y Adrián se armaron
-  con lo que escribió el dueño
 - Precios o planes y garantía, si se quieren mostrar
 
 No inventar precios, garantías, testimonios ni datos: si falta algo, preguntar.
