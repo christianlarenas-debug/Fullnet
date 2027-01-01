@@ -22,6 +22,7 @@ Objetivo de la página: que el visitante escriba por WhatsApp.
 - Marcas con las que trabaja: Hikvision, Dahua, Intelbras, TP-Link, VIGI, Tiandy y EZVIZ
 - "Nosotros", en este orden: Christian Larenas (director), Adrián Bonfrisco (socio-técnico) y Carlos Costa (socio-técnico).
   Foto, nombre, cargo y descripción (armadas con lo que escribió el dueño), sin celulares ni correos personales
+- Christian y Adrián están certificados por Hikvision
 - Las ocho fotos de `public/trabajos` son trabajos de FullNet y los clientes permiten mostrarlas.
   Las dos de cableado son un antes y después del mismo trabajo. No nombrar edificios ni direcciones
 - Mesh mejora la cobertura: nunca decir que aumenta la velocidad contratada
