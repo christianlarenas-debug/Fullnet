@@ -10,6 +10,7 @@ Objetivo de la página: que el visitante escriba por WhatsApp.
 - Lugares: casas, apartamentos, comercios, edificios y cooperativas
 - Teléfono con WhatsApp: 094 19 58 00 (internacional: +598 94 195 800)
 - Teléfono de línea: 2204 6138 (internacional: +598 2204 6138), en el cabezal debajo del celular y en Contacto. No tiene enlace de WhatsApp
+- Oficinas: Espinillo 573, Araminda, Canelones, en Contacto con enlace a Google Maps
 - Correo público: christian.larenas@gmail.com
 - Redes: Instagram @fullneturuguay y YouTube @FullnetUruguay, con ícono en Contacto
 - Videos de YouTube en la sección `#video`: "Analógico a IP" (`PLiIioKSRoM`) y "fullnet ezviz" (`407u5s2uXjQ`,
