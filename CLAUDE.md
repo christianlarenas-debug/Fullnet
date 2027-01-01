@@ -30,7 +30,8 @@ Objetivo de la página: que el visitante escriba por WhatsApp.
 - Logos de proveedores: van los nombres en texto hasta tener los archivos oficiales y su
   autorización de uso (Dahua la exige por escrito)
 - Qué marca se usa para mesh
-- Sección "Nosotros": descripciones de las tres personas (el dueño las dará más adelante)
+- Sección "Nosotros": descripciones de Adrián y Carlos (el dueño las dará más adelante). La de Christian se armó con
+  lo que escribió él
 - Precios o planes y garantía, si se quieren mostrar
 
 No inventar precios, garantías, testimonios ni datos: si falta algo, preguntar.
